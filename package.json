@@ -1,7 +1,0 @@
-{
-  "name": "draft5-static",
-  "version": "1.0.0",
-  "scripts": {
-    "build": "echo 'No build needed'"
-  }
-}
